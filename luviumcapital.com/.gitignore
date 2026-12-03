@@ -1,2 +1,8 @@
 .vercel
 .env*
+node_modules
+dist
+node_modules/
+css/portfolio-carousel.css
+js/portfolio-carousel.js
+package-lock.json
