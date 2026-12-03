@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+/*
+ * As on luvium.co.za: brand tokens are not redefined here. --bg, --ink,
+ * --muted, --surface-2, --gold, --navy, --serif and --sans are declared
+ * once in /css/site.css (including the dark-theme overrides) and cascade
+ * to :root for the whole page. Pointing Tailwind's theme tokens at those
+ * same custom properties keeps this component in lock-step with the rest
+ * of the site and the theme toggle, with nothing to keep in sync by hand.
+ * These are declared with the Tailwind-prefixed --color-*/--font-* names
+ * only, so nothing here shadows the site's own bare --bg/--ink/--muted
+ * variables used elsewhere on the page.
+ */
+@theme inline {
+  --color-background: var(--bg);
+  --color-foreground: var(--ink);
+  --color-muted: var(--surface-2);
+  --color-muted-foreground: var(--muted);
+  --font-sans: var(--sans);
+  --font-serif: var(--serif);
+}
