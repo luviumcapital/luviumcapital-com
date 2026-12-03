@@ -56,8 +56,8 @@
     }
   },
   "framework": null,
-  "buildCommand": "echo static",
-  "installCommand": "echo static",
+  "buildCommand": "npm run build && rm -rf node_modules",
+  "installCommand": "npm install",
   "outputDirectory": ".",
   "redirects": [
     {
