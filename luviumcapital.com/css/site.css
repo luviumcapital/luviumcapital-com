@@ -344,3 +344,19 @@ html.js .reveal.d4{transition-delay:.32s}
   .hero h1 em::after{transform:none}
 }
 @media print{.site-header,.progress,body::after{display:none}}
+
+
+/* Portfolio index (holdco catalog, no icon boxes) */
+.about-prose{max-width:42rem}
+.index{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.index-row{counter-increment:idx;display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:20px;align-items:center;padding:28px 0;border-bottom:1px solid var(--line)}
+.index-num{font:600 clamp(1.5rem,2.8vw,2rem)/1 var(--serif);color:var(--line-strong)}
+.index-body h3{font-size:1.3rem;margin-bottom:.25em}
+.index-body h3 a{text-decoration:none}
+.index-body h3 a:hover{text-decoration:underline}
+.index-body p{margin:0;color:var(--muted)}
+.index-tag{font:600 .78rem/1 var(--sans);text-transform:uppercase;letter-spacing:.08em;color:var(--muted);white-space:nowrap}
+@media (max-width:620px){
+  .index-row{grid-template-columns:36px minmax(0,1fr);padding:20px 0}
+  .index-tag{grid-column:2;margin-top:4px}
+}
